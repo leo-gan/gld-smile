@@ -1,5 +1,7 @@
 # mojo-smile
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 mojo-smile is a [Smile](https://github.com/FasterXML/smile-format-specification)
 serializer written in [Mojo](https://www.modular.com/mojo). The runtime and the
 code generator are Mojo. They do not wrap Jackson, libsmile, or any other C,
